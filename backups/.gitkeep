@@ -1,0 +1,8 @@
+# Backup Directory
+
+This directory will contain automatic backups of your Firebase Remote Config templates before any changes are applied.
+
+Backup files are named with timestamps like:
+`remote-config-backup-2026-01-14T10-30-45-123Z.json`
+
+These backups can be used to restore previous configurations if needed.
